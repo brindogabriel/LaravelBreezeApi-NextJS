@@ -1,27 +1,27 @@
 # Laravel Breeze API + Next.js TypeScript
 
-Un template moderno y profesional que combina un backend robusto con Laravel 12 y un frontend elegante con Next.js 16, TypeScript y Tailwind CSS. Este proyecto es una extensión mejorada de [Laravel Breeze Next TypeScript](https://github.com/Byandev/laravel-breeze-next-typescript) con funcionalidades adicionales en el backend.
+Un template moderno y profesional que combina un backend robusto con Laravel 13 y un frontend elegante con Next.js 16, TypeScript y Tailwind CSS. Este proyecto es una extensión mejorada de [Laravel Breeze Next TypeScript](https://github.com/Byandev/laravel-breeze-next-typescript) con funcionalidades adicionales en el backend.
 
 ## 🎯 Descripción
 
 Este template proporciona una solución fullstack completa y lista para producción, combinando:
 
-- **Backend**: API RESTful moderna con Laravel 12, autenticación mediante Sanctum y una estructura escalable
+- **Backend**: API RESTful moderna con Laravel 13, autenticación mediante Sanctum y una estructura escalable
 - **Frontend**: Aplicación React moderna con TypeScript, Tailwind CSS y componentes respetuosos con la accesibilidad
 
 Ideal para desarrollar aplicaciones web SPA (Single Page Application) con seguridad robusta y experiencia de usuario moderna.
 
 ## 🚀 Características Principales
 
-### Backend (Laravel 12)
-- ✅ **Laravel 12** - Framework PHP moderno y maduro
+### Backend (Laravel 13)
+- ✅ **Laravel 13** - Framework PHP moderno y maduro
 - ✅ **Laravel Sanctum** - Autenticación API segura con tokens
 - ✅ **CORS Configurado** - Comunicación segura entre frontend y backend
 - ✅ **Breeze Starter Kit** - Estructura de autenticación preconfigurada
 - ✅ **Pest Testing** - Framework moderno de testing para PHP
 - ✅ **Base de datos** - Migraciones y seeders listos
 - ✅ **Queue Support** - Sistema de colas para tareas asincrónicas
-- ✅ **PHP 8.2+** - Últimas características del lenguaje
+- ✅ **PHP 8.4+** - Últimas características del lenguaje
 
 ### Frontend (Next.js 16)
 - ✅ **Next.js 16** - Framework React con soporte SSR y optimizaciones
@@ -99,7 +99,7 @@ composer run dev
 Esto ejecutará en paralelo:
 - Servidor Laravel (`php artisan serve`)
 - Cola de trabajos (`php artisan queue:listen`)
-- Servidor de desarrollo de Next.js (`npm run dev`)
+- Servidor de desarrollo de Next.js (`pnpm dev`)
 
 ### Opción 2: Ejecutar Manualmente
 
@@ -306,7 +306,7 @@ Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE.md](LICEN
 ## 🙏 Créditos
 
 - **Frontend Base**: [Laravel Breeze Next TypeScript](https://github.com/Byandev/laravel-breeze-next-typescript) por [@Byandev](https://github.com/Byandev)
-- **Backend**: Laravel 12 y Laravel Breeze oficial
+- **Backend**: Laravel 13 y Laravel Breeze oficial
 - **Comunidad**: Laravel y Next.js communities
 
 ## 📞 Soporte
@@ -320,4 +320,4 @@ Si encuentras problemas:
 
 ---
 
-**Hecho con ❤️ usando Laravel 12 y Next.js 16**
+**Hecho con ❤️ usando Laravel 13 y Next.js 16**
