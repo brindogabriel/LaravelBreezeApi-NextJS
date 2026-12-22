@@ -17,25 +17,25 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@headlessui/react": "^2.2.9",
+    "@headlessui/react": "^2.2.10",
     "@tailwindcss/forms": "^0.5.11",
-    "axios": "^1.14.0",
+    "axios": "^1.22.0",
     "formik": "^2.4.9",
-    "next": "latest",
+    "next": "^16.5.3",
     "react": "latest",
-    "react-dom": "^19.2.4",
-    "swr": "^2.4.1",
+    "react-dom": "^19.3.1",
+    "swr": "^2.5.1",
     "yup": "^1.7.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.2.2",
-    "@types/node": "^25.5.2",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "eslint": "^10.2.0",
-    "eslint-config-next": "16.2.2",
-    "postcss": "^8.5.8",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
     "tailwindcss": "latest",
-    "typescript": "^6.0.2"
+    "typescript": "^7.1.2"
   }
 }
