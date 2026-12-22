@@ -125,7 +125,7 @@ pnpm dev
 
 ```
 LaravelBreezeApi_Nextjs/
-├── Backend/                          # API Laravel 12
+├── Backend/                          # API Laravel 13
 │   ├── app/
 │   │   ├── Http/
 │   │   │   ├── Controllers/         # Controladores API
@@ -143,7 +143,7 @@ LaravelBreezeApi_Nextjs/
 │   ├── tests/                        # Tests con Pest
 │   └── storage/                      # Archivos y logs
 │
-├── Frontend/                         # App Next.js 14
+├── Frontend/                         # App Next.js 16
 │   ├── src/
 │   │   ├── app/                     # App Router de Next.js
 │   │   ├── components/              # Componentes React
@@ -174,6 +174,28 @@ POST   /api/auth/logout             # Cerrar sesión
 GET    /api/user                    # Obtener datos del usuario actual
 POST   /api/auth/forgot-password    # Solicitar reset de contraseña
 ```
+
+### Crear un Bearer Token para la exportación
+
+Puedes generar un token personal de Sanctum desde Tinker. Primero entra al directorio del backend:
+
+```bash
+cd Backend
+php artisan tinker
+```
+
+Dentro de Tinker, busca el usuario y crea el token:
+
+```php
+$user = App\Models\User::where('email', 'test@example.com')->firstOrFail();
+$token = $user->createToken('postman')->plainTextToken;
+$token;
+```
+
+Tinker mostrará el token completo, con el formato `1|...`. Copia ese valor para usarlo al exportar la colección de Postman.
+
+El usuario `test@example.com` se crea con `php artisan db:seed`; su contraseña predeterminada es `password`. Puedes cambiar el correo del comando por el de cualquier usuario existente.
+
 ## 🔌 Exportación de Postman
 
 Este proyecto incluye el paquete **[Laravel API to Postman](https://github.com/andreaselia/laravel-api-to-postman)** que permite generar automáticamente una colección de Postman basada en tus rutas API.
@@ -208,11 +230,15 @@ Esto generará un archivo JSON en `storage/app/` que puedes importar directament
 php artisan export:postman --bearer="1|XXNKXXqJjfzG8XXSvXX1Q4pxxnkXmp8tT8TXXKXX"
 ```
 
+Reemplaza el ejemplo por el token completo generado con Tinker. La colección exportada incluirá ese token como autenticación Bearer.
+
 #### Con Autenticación Basic Auth
 
 ```bash
 php artisan export:postman --basic="username:password123"
 ```
+
+También puedes usar Basic Auth si tu colección necesita credenciales de usuario y contraseña en lugar de un token Sanctum.
 
 El archivo generado incluirá automáticamente:
 - ✅ Todas las rutas API
